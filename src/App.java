@@ -11,6 +11,8 @@ public class App {
             border += "-";
         }
 
+        
+
         border += "+";
 
         System.out.println(border);
